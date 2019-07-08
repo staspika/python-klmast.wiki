@@ -34,6 +34,9 @@ Følgende forutsetninger ligger til grunn for programmet:
 * Det forutsettes at avstand fra loddavspenning til fixpunkt i begge retninger er like lang. Dette kommer til anvendelse ved torsjonsberegning for linjemast m/dobbel utligger og for siste seksjonsmast før avspenning.
 
 # Inngangsdata
+
+Bare ledninger som er tegnet med rødt (heltrukken linje) inngår i beregninger av aktuell mast. Ledninger med blå farge (stiplet) er vist for å gi bedre oversikt.
+
 ## Mastefelt
 ### Linjemast med enkel utligger
 ### Linjemast med dobbel utligger
